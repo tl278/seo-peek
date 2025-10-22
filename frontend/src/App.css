@@ -1,24 +1,25 @@
 .app {
   min-height: 100vh;
-  background: #0f1419;
+  background: #f5f8fa;
   padding: 2rem;
 }
 
 .header {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 2rem;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
 }
 
 .logo {
-  font-size: 1.2rem;
+  font-size: 2.5rem;
 }
 
 .app-title {
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: #e1e8ed;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0f1419;
 }
 
 .url-input-container {
@@ -29,19 +30,20 @@
 .url-input-wrapper {
   display: flex;
   gap: 1rem;
-  background: #1c2732;
+  background: #ffffff;
   padding: 1rem;
   border-radius: 8px;
-  border: 1px solid #2d3843;
+  border: 1px solid #e1e8ed;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .url-input {
   flex: 1;
-  background: #0f1419;
-  border: 1px solid #2d3843;
+  background: #f5f8fa;
+  border: 1px solid #cfd9de;
   border-radius: 6px;
   padding: 0.75rem 1rem;
-  color: #e1e8ed;
+  color: #0f1419;
   font-size: 0.95rem;
   outline: none;
   transition: border-color 0.2s;
@@ -52,7 +54,7 @@
 }
 
 .url-input::placeholder {
-  color: #6e767d;
+  color: #536471;
 }
 
 .peek-button {
@@ -72,24 +74,24 @@
 }
 
 .peek-button:disabled {
-  background: #2d3843;
+  background: #cfd9de;
   cursor: not-allowed;
 }
 
 .loading {
   text-align: center;
   padding: 2rem;
-  color: #6e767d;
+  color: #536471;
 }
 
 .error-message {
   max-width: 800px;
   margin: 2rem auto;
-  background: #3a1f1f;
-  border: 1px solid #8b3a3a;
+  background: #fff5f5;
+  border: 1px solid #ffc9c9;
   border-radius: 8px;
   padding: 1rem;
-  color: #ff6b6b;
+  color: #c92a2a;
 }
 
 .results-container {
@@ -103,7 +105,7 @@
 }
 
 .score-label {
-  color: #6e767d;
+  color: #536471;
   font-size: 0.9rem;
   margin-bottom: 0.5rem;
 }
@@ -115,7 +117,7 @@
 }
 
 .score-display .score-separator {
-  color: #6e767d;
+  color: #536471;
   font-size: 2rem;
 }
 

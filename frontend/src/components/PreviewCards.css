@@ -5,16 +5,17 @@
 }
 
 .preview-card {
-  background: #1c2732;
+  background: #ffffff;
   border-radius: 12px;
   padding: 1.5rem;
-  border: 1px solid #2d3843;
+  border: 1px solid #e1e8ed;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .preview-title {
   font-size: 1rem;
   font-weight: 600;
-  color: #e1e8ed;
+  color: #0f1419;
   margin-bottom: 1rem;
 }
 

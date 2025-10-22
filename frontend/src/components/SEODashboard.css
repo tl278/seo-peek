@@ -1,14 +1,15 @@
 .seo-dashboard {
-  background: #1c2732;
+  background: #ffffff;
   border-radius: 12px;
   padding: 1.5rem;
-  border: 1px solid #2d3843;
+  border: 1px solid #e1e8ed;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .dashboard-title {
   font-size: 1.1rem;
   font-weight: 600;
-  color: #e1e8ed;
+  color: #0f1419;
   margin-bottom: 1rem;
 }
 
@@ -19,15 +20,15 @@
 }
 
 .tag-item {
-  background: #0f1419;
+  background: #f5f8fa;
   border-radius: 8px;
-  border: 1px solid #2d3843;
+  border: 1px solid #e1e8ed;
   overflow: hidden;
   transition: all 0.2s;
 }
 
 .tag-item:hover {
-  border-color: #3d4853;
+  border-color: #cfd9de;
 }
 
 .tag-item.valid {
@@ -61,29 +62,30 @@
 
 .tag-title {
   font-weight: 600;
-  color: #e1e8ed;
+  color: #0f1419;
   margin-bottom: 0.25rem;
 }
 
 .tag-subtitle {
   font-size: 0.85rem;
-  color: #6e767d;
+  color: #536471;
 }
 
 .tag-details {
   padding: 0 1rem 1rem 1rem;
-  border-top: 1px solid #2d3843;
+  border-top: 1px solid #e1e8ed;
   margin-top: 0.5rem;
   padding-top: 1rem;
 }
 
 .tag-value {
-  background: #0a0e13;
+  background: #ffffff;
+  border: 1px solid #e1e8ed;
   border-radius: 6px;
   padding: 0.75rem;
   margin-bottom: 0.75rem;
   font-size: 0.85rem;
-  color: #8b98a5;
+  color: #536471;
   word-break: break-word;
 }
 
@@ -107,13 +109,13 @@
 }
 
 .issue-item.error {
-  background: #3a1f1f;
-  color: #ff6b6b;
+  background: #fff5f5;
+  color: #c92a2a;
   border-left: 3px solid #f91880;
 }
 
 .issue-item.warning {
-  background: #3a3520;
-  color: #ffd400;
+  background: #fffbeb;
+  color: #b45309;
   border-left: 3px solid #ffd400;
 }
