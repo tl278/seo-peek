@@ -1,0 +1,152 @@
+{
+  "rules": {
+    "title": {
+      "weight": 20,
+      "checks": [
+        {
+          "type": "exists",
+          "message": "Title tag is missing",
+          "severity": "error",
+          "points": -20
+        },
+        {
+          "type": "length",
+          "min": 30,
+          "max": 60,
+          "message": "Title should be between 30-60 characters for optimal display",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "notEmpty",
+          "message": "Title tag is empty",
+          "severity": "error",
+          "points": -15
+        }
+      ]
+    },
+    "description": {
+      "weight": 20,
+      "checks": [
+        {
+          "type": "exists",
+          "message": "Meta description is missing",
+          "severity": "error",
+          "points": -20
+        },
+        {
+          "type": "length",
+          "min": 120,
+          "max": 160,
+          "message": "Description should be between 120-160 characters",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "notEmpty",
+          "message": "Meta description is empty",
+          "severity": "error",
+          "points": -15
+        }
+      ]
+    },
+    "canonical": {
+      "weight": 10,
+      "checks": [
+        {
+          "type": "exists",
+          "message": "Canonical URL is missing",
+          "severity": "warning",
+          "points": -10
+        },
+        {
+          "type": "validUrl",
+          "message": "Canonical URL is not valid",
+          "severity": "error",
+          "points": -8
+        }
+      ]
+    },
+    "robots": {
+      "weight": 15,
+      "checks": [
+        {
+          "type": "exists",
+          "message": "Robots meta tag is missing",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "noindex",
+          "message": "Page is set to noindex - it won't appear in search results",
+          "severity": "error",
+          "points": -15
+        },
+        {
+          "type": "nofollow",
+          "message": "Page is set to nofollow - search engines won't follow links",
+          "severity": "warning",
+          "points": -5
+        }
+      ]
+    },
+    "openGraph": {
+      "weight": 20,
+      "checks": [
+        {
+          "type": "ogTitle",
+          "message": "og:title is missing",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "ogDescription",
+          "message": "og:description is missing",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "ogImage",
+          "message": "og:image is missing",
+          "severity": "warning",
+          "points": -7
+        },
+        {
+          "type": "ogUrl",
+          "message": "og:url is missing",
+          "severity": "warning",
+          "points": -3
+        }
+      ]
+    },
+    "twitterCard": {
+      "weight": 15,
+      "checks": [
+        {
+          "type": "twitterCard",
+          "message": "twitter:card is missing",
+          "severity": "warning",
+          "points": -5
+        },
+        {
+          "type": "twitterTitle",
+          "message": "twitter:title is missing",
+          "severity": "warning",
+          "points": -3
+        },
+        {
+          "type": "twitterDescription",
+          "message": "twitter:description is missing",
+          "severity": "warning",
+          "points": -3
+        },
+        {
+          "type": "twitterImage",
+          "message": "twitter:image is missing",
+          "severity": "warning",
+          "points": -4
+        }
+      ]
+    }
+  }
+}

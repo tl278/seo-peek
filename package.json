@@ -1,0 +1,14 @@
+{
+  "name": "seo-peek",
+  "version": "1.0.0",
+  "description": "Interactive SEO meta tag analyzer with visual dashboard and preview cards",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "dev": "echo Run 'npm run backend' in one terminal and 'npm run frontend' in another terminal"
+  },
+  "keywords": ["seo", "meta-tags", "analyzer", "react", "express"],
+  "author": "",
+  "license": "MIT"
+}

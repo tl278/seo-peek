@@ -1,0 +1,119 @@
+.seo-dashboard {
+  background: #1c2732;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #2d3843;
+}
+
+.dashboard-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e1e8ed;
+  margin-bottom: 1rem;
+}
+
+.tags-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tag-item {
+  background: #0f1419;
+  border-radius: 8px;
+  border: 1px solid #2d3843;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.tag-item:hover {
+  border-color: #3d4853;
+}
+
+.tag-item.valid {
+  border-left: 3px solid #00ba7c;
+}
+
+.tag-item.warning {
+  border-left: 3px solid #ffd400;
+}
+
+.tag-item.error {
+  border-left: 3px solid #f91880;
+}
+
+.tag-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.status-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.tag-info {
+  flex: 1;
+}
+
+.tag-title {
+  font-weight: 600;
+  color: #e1e8ed;
+  margin-bottom: 0.25rem;
+}
+
+.tag-subtitle {
+  font-size: 0.85rem;
+  color: #6e767d;
+}
+
+.tag-details {
+  padding: 0 1rem 1rem 1rem;
+  border-top: 1px solid #2d3843;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+}
+
+.tag-value {
+  background: #0a0e13;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: #8b98a5;
+  word-break: break-word;
+}
+
+.tag-value pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+.tag-issues {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.issue-item {
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.issue-item.error {
+  background: #3a1f1f;
+  color: #ff6b6b;
+  border-left: 3px solid #f91880;
+}
+
+.issue-item.warning {
+  background: #3a3520;
+  color: #ffd400;
+  border-left: 3px solid #ffd400;
+}
